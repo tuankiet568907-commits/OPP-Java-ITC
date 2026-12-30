@@ -1,0 +1,138 @@
+@startuml
+skinparam ClassAttributeIconSize 0
+
+class SinhVien {
+    ~sc: Scanner
+    -list: ArrayList<String>
+    +SinhVien()
+    +SinhVien(list: ArrayList<String>)
+    +getList(): ArrayList<String>
+    +setList(list: ArrayList<String>): void
+    +nhap(): void
+    +xuat(): void
+    +ngaunhien(): void
+    +sapxep(): void
+    +xoa(): void
+    +menu(): void
+}
+
+class QLSinhVien {
+    +{static} main(args: String[]): void
+}
+
+class BTArrayList {
+    ~{static} sc: Scanner
+    +{static} nhapn(): void
+    +{static} danhsach(): void
+    +{static} sinhvien(): void
+    +{static} xuat(x: ArrayList<?>): void
+    +{static} tanggiam(): void
+    +{static} main(args: String[]): void
+}
+
+class HCN {
+    ~dai: int
+    ~rong: int
+    +HCN()
+    +HCN(dai: int, rong: int)
+    ~dientich(): int
+    +nhap(): void
+    ~isSquare(): void
+    +xuat(): void
+    +{static} main(args: String[]): void
+}
+
+class HCN2 {
+    -dai: double
+    -rong: double
+    +HCN2()
+    +HCN2(dai: double, rong: double)
+    +getDai(): double
+    +getRong(): double
+    +setDai(dai: double): void
+    +setRong(rong: double): void
+    +chuvi(): double
+    +dientich(): double
+    +ktra(): boolean
+    +xuat(): void
+    +{static} main(args: String[]): void
+}
+
+class QuangLyNV {
+    ~sc: Scanner
+    -manv: String
+    -hten: String
+    -luongcoban: double
+    -ngaycong: int
+    +QuangLyNV()
+    +QuangLyNV(manv: String, hten: String, luongcoban: double, ngaycong: int)
+    +getSc(): Scanner
+    +setSc(sc: Scanner): void
+    +getManv(): String
+    +setManv(manv: String): void
+    +getHten(): String
+    +setHten(hten: String): void
+    +getLuongcoban(): double
+    +setLuongcoban(luongcoban: double): void
+    +getNgaycong(): int
+    +setNgaycong(ngaycong: int): void
+    +Luongthuclinh(): double
+    +hienthi(): void
+    +{static} main(args: String[]): void
+}
+
+class SanPham {
+    -tenSP: String
+    -giaSP: double
+    -giamGia: double
+    +SanPham()
+    +SanPham(tenSP: String, giaSP: double, giamGia: double)
+    +SanPham(tenSP: String, giaSP: double)
+    +setTenSP(tenSP: String): void
+    +setGiaSP(giaSP: double): void
+    +setGiamGia(giamGia: double): void
+    +getTenSP(): String
+    +getGiaSP(): double
+    +getGiamGia(): double
+    +nhap(): void
+    +getthuenhapkhau(): double
+    +xuat(): void
+    +{static} main(args: String[]): void
+}
+
+class Student {
+    ~ten: String
+    ~diemtoan: float
+    ~diemhoa: float
+    +Student()
+    +Student(ten: String, diemtoan: float, diemhoa: float)
+    +diemTB(): float
+    +nhap(): void
+    +xuat(): void
+    +{static} main(args: String[]): void
+}
+
+class pheptinh {
+    ~x: int
+    ~y: int
+    +pheptinh()
+    +pheptinh(x: int, y: int)
+    ~tong(): int
+    ~nhap(): void
+    +xuat(): void
+    +{static} main(args: String[]): void
+}
+
+class sinhvien {
+    ~mssv: int
+    ~hoten: String
+    +sinhvien()
+    +sinhvien(mssv: int, hoten: String)
+    +nhap(): void
+    +xuat(): void
+    +{static} main(args: String[]): void
+}
+
+QLSinhVien ..> SinhVien : Quan he phu thuoc
+
+@enduml
