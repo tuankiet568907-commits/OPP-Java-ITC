@@ -1,3 +1,4 @@
+package com.example.chuong2.BaitapC2;
 
 import java.util.Scanner;
 public class sinhvien {
@@ -6,8 +7,8 @@ String hoten;
 public sinhvien(int mssv, String hoten){
     this.mssv=mssv;
     this.hoten=hoten;
+}
     public sinhvien(){
-    }
     }
 public void nhap(){
     Scanner sc=new Scanner(System.in);
@@ -22,7 +23,7 @@ public void xuat(){
     System.out.println("Ho ten:"+hoten);
 }
 public static void main(String[] args) {
-    sinhvien sv=new sinhvien();
+    sinhvien sv = new sinhvien();
     sv.nhap();
     sv.xuat();
 }

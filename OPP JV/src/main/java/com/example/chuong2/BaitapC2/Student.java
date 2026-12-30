@@ -1,4 +1,4 @@
-package main.java.com.example.chuong2;
+package com.example.chuong2.BaitapC2;
 import java.util.Scanner;
 public class Student {
 String ten;

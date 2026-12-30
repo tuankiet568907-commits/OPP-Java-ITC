@@ -1,0 +1,17 @@
+@startuml
+skinparam classAttributeIconSize 0
+class point{
+    -tungdo: int
+    -hoanhdo: int
+    +point(tungdo : 0, hoanhdo : 0)
+    +point(tungdo: int, hoanhdo: int)
+    +khoigan() : int
+    +dichuyen() : int
+    +hienthi() : void
+    }
+    class point{
+        +pt()
+    }
+    pt <|-- point : Quan he ke thua
+    @enduml
+
