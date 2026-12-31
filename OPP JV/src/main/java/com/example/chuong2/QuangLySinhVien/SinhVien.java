@@ -24,7 +24,7 @@ Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         sc.nextLine();
         for( int i=0;i<n;i++){
-            System.out.println("Nhap ho ten thu ["+i+1+"]: ");
+            System.out.println("Nhap ho ten thu ["+i+"]: ");
             String hoten = sc.nextLine();
             list.add(hoten);
         }
